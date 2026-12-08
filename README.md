@@ -13,9 +13,9 @@ Projet réalisé en équipe, en méthode Scrum, dans le cadre du **BTS SIO optio
 
 | Prénom Nom | Pseudo GitHub | Scrum Master au sprint |
 |---|---|---|
-| Mayas Debahi | mayasdebahi-png | Sprint 1 |
+| Mayas Debahi | mayasdebahi-png | Sprint 1 et Sprint 3 |
 | Zhang Jiamo | zhangjiamo | Sprint 2 |
-| Youssouf Gueye | YoussoufGueye | Sprint 3 |
+| Youssouf Gueye | YoussoufGueye | Pas de Scrum Master pour l'instant |
 
 ---
 
