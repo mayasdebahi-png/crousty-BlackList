@@ -35,6 +35,8 @@
 - Ce que je n'ai pas encore compris : avoir confiance en sois
 - Ce qui n'est pas terminé et où ça en est (nom de la branche) : rien
 
+## Mon bilan personnel : Youssouf Gueye
+
 **Prénom :Youssouf
 
 - Ce que j'ai réalisé dans le projet (numéros de TODO, liens des pull requests) :S2-03 et S2-02 
