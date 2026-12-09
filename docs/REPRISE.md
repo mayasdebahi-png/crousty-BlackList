@@ -30,7 +30,7 @@
 
 **Prénom :JIAMO ZHANG
 
-- Ce que j'ai réalisé dans le projet (numéros de TODO, liens des pull requests) :S2-01 et S2-04 / S3-01 et S3-07
+- Ce que j'ai réalisé dans le projet (numéros de TODO, liens des pull requests) :https://github.com/mayasdebahi-png/crousty-BlackList/pull/30 et https://github.com/mayasdebahi-png/crousty-BlackList/pull/33 / https://github.com/mayasdebahi-png/crousty-BlackList/pull/39 et https://github.com/mayasdebahi-png/crousty-BlackList/pull/48
 - Ce que je sais maintenant faire seul : un peu de tout dans les taches (je comprend comment ça marche le code et comment ouvrir un site en local puis faire fonctionné)
 - Ce que je n'ai pas encore compris : avoir confiance en sois
 - Ce qui n'est pas terminé et où ça en est (nom de la branche) : rien
