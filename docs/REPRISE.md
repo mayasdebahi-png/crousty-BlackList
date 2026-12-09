@@ -24,9 +24,16 @@
 
 ## Mon bilan personnel : Zhang Jiamo
 
-**Prénom :** Jiamo
+**Prénom :JIAMO ZHANG
 
-- Ce que j'ai réalisé dans le projet (numéros de TODO, liens des pull requests) : sprint 3 : S3-01, lecture d'un produit par son identifiant (PR #39), et S3-07, bouton « Retirer » dans la vue du panier (PR #48). Sprints 1 et 2 : à compléter par Jiamo.
-- Ce que je sais maintenant faire seul : …
-- Ce que je n'ai pas encore compris : …
-- Ce qui n'est pas terminé et où ça en est (nom de la branche) : …
+- Ce que j'ai réalisé dans le projet (numéros de TODO, liens des pull requests) :S2-01 et S2-04 / S3-01 et S3-07
+- Ce que je sais maintenant faire seul : un peu de tout dans les taches (je comprend comment ça marche le code et comment ouvrir un site en local puis faire fonctionné)
+- Ce que je n'ai pas encore compris : avoir confiance en sois
+- Ce qui n'est pas terminé et où ça en est (nom de la branche) : rien
+
+**Prénom :Youssouf
+
+- Ce que j'ai réalisé dans le projet (numéros de TODO, liens des pull requests) :S2-03 et S2-02 
+- Ce que je sais maintenant faire seul : branche pull request,fusioner..
+- Ce que je n'ai pas encore compris : pleine de choses 
+- Ce qui n'est pas terminé et où ça en est (nom de la branche) : normalemet rien
