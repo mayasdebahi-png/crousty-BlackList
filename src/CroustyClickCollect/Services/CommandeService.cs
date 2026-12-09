@@ -42,7 +42,7 @@ public class CommandeService
     foreach (var ligne in panier)
 {
         var produit = _produits.GetParId(ligne.ProduitId);
-        if (produit == null || !produit.EstActif)
+        if (produit == null || !produit.Actif)
         {
             return null; // produit supprimé ou désactivé → on refuse la commande
         }

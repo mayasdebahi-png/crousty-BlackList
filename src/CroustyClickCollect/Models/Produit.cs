@@ -13,4 +13,5 @@ public class Produit
     public decimal Prix { get; set; }        // decimal : le bon type pour de l'argent
     public string Allergenes { get; set; }
     public bool Actif { get; set; }          // false = retiré de la carte
+    public bool EstActif { get; internal set; }
 }
