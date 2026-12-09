@@ -33,16 +33,21 @@ public class CommandeService
     /// Renvoie la commande enregistrée, ou null si un produit n'est plus disponible.
     /// </summary>
     public Commande Valider(List<LignePanier> panier, int restaurantId, DateTime creneau,
-                            string prenom, string telephone)
-    {
-        // TODO S4-03 (sprint 4) : recalculer les prix côté serveur (RG5).
-        //   Consigne : pour chaque ligne du panier, relire le produit dans la base et
-        //              remplacer ligne.PrixUnitaire par le prix de la base. Si le produit
-        //              n'existe plus ou n'est plus actif, renvoyer null.
-        //   Indice   : une boucle foreach et _produits.GetParId(...).
-        //   Pourquoi : le prix a pu changer depuis l'ajout au panier ; on ne fait
-        //              confiance qu'à la base (voir README > Bonnes pratiques).
-
+                        string prenom, string telephone)
+{
+    // TODO S4-03 (sprint 4) : recalculer les prix côté serveur (RG5).
+    //   Consigne : pour chaque ligne du panier, relire le produit dans la base et
+    //              remplacer ligne.PrixUnitaire par le prix de la base. Si le produit
+    //              n'existe plus ou n'est plus actif, renvoyer null.
+    foreach (var ligne in panier)
+{
+        var produit = _produits.GetParId(ligne.ProduitId);
+        if (produit == null || !produit.Actif)
+        {
+            return null; // produit supprimé ou désactivé → on refuse la commande
+        }
+        ligne.PrixUnitaire = produit.Prix; // le prix de la base fait foi (RG5)
+}
         var commande = new Commande
         {
             RestaurantId = restaurantId,
