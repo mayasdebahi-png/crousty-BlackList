@@ -14,6 +14,10 @@
 
 **Prénom :** Mayas
 
+- Ce que j'ai réalisé dans le projet (numéros de TODO, liens des pull requests) : …
+- Ce que je sais maintenant faire seul : je sais faire un peu de tout (je comprend comment ca marche le code,comment ouvrir un site en local)
+- Ce que je n'ai pas encore compris : comment mettre le taff de chacun le mettre en commun 
+- Ce qui n'est pas terminé et où ça en est (nom de la branche) : j'ai fait
 - Ce que j'ai réalisé dans le projet (numéros de TODO, liens des pull requests) :
   - Sprint 1 : lecture des produits avec Dapper (S1-03), prix au format 9,00 € (S1-04), pied de page (S1-02), texte d'accueil (S1-05), README (S1-01).
   - Sprint 2 : pages mentions légales (S2-05), confidentialité (S2-06) et CGV (S2-07).
