@@ -14,14 +14,29 @@ public static class CreneauService
     /// Exemple : restaurant ouvert de 11:30 à 23:00, il est 12:07
     ///   → 12:30, 12:45, 13:00 … 22:45 (le dernier créneau finit à 23:00).
     /// </summary>
-    public static List<DateTime> CreneauxDisponibles(DateTime maintenant, TimeSpan ouverture, TimeSpan fermeture)
+public static List<DateTime> CreneauxDisponibles(DateTime maintenant, TimeSpan ouverture, TimeSpan fermeture)
+{
+    var creneaux = new List<DateTime>();
+
+    // Première heure possible du jour : 11:30, 11:45, 12:00… (l'ouverture + multiples de 15 min)
+    var debut = maintenant.Date + ouverture;
+
+    // Un créneau est proposé seulement s'il commence au moins 20 min après « maintenant »
+    var prochainCreneauPossible = maintenant.AddMinutes(DelaiPreparationMinutes);
+    while (debut < prochainCreneauPossible)
     {
-        // TODO S4-01 (sprint 4) : calculer la liste des créneaux de retrait (RG3).
-        //   Consigne : un créneau est proposé s'il commence au moins 20 minutes après
-        //              « maintenant » et s'il se termine au plus tard à la fermeture.
-        //   Indice   : partez de maintenant.Date + ouverture, puis avancez de 15 minutes
-        //              avec une boucle while et AddMinutes(...). Les tests de
-        //              CreneauServiceTests.cs donnent des exemples précis.
-        return new List<DateTime>();
+        debut = debut.AddMinutes(DureeCreneauMinutes);
+    }
+
+    // Le dernier créneau doit SE TERMINER au plus tard à la fermeture
+    var fermetureDuJour = maintenant.Date + fermeture;
+    var duree = TimeSpan.FromMinutes(DureeCreneauMinutes);
+    while (debut + duree <= fermetureDuJour)
+    {
+        creneaux.Add(debut);
+        debut = debut.AddMinutes(DureeCreneauMinutes);
+    }
+
+    return creneaux;
     }
 }
