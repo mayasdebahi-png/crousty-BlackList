@@ -13,9 +13,11 @@
 | 3 | 2 | Je clique sur « Mentions légales » dans le pied de page | La page des mentions légales s'affiche | |
 | 4 | 2 | Je clique sur « Confidentialité » dans le pied de page | La page de politique de confidentialité s'affiche | |
 | 5 | 2 | Je clique sur « Conditions de vente » dans le pied de page | La page des CGV s'affiche | |
-| 6 | 3 | Sur l'accueil, je clique sur « Commander » puis « Choisir ce restaurant » | La carte s'affiche, le restaurant choisi est mémorisé | |
-| 7 | 3 | J'ajoute un plat avec une sauce au panier | La page Panier montre une ligne : produit, sauce, quantité, prix | |
-| 8 | 3 | J'ajoute le même plat avec la même sauce | Il n'y a toujours qu'une ligne, la quantité augmente | |
-| 9 | 3 | Je compose le panier du scénario République (3 lignes) | Le total affiché est 20,50 € | |
-| 10 | 3 | Je clique sur « Retirer » sur la ligne du soda | La ligne disparaît, le total passe à 18,00 € | |
-| 11 | 3 | J'essaie d'ajouter un 11e article | Le message « Une commande contient au maximum 10 articles. » s'affiche, le panier ne change pas | |
+| 6 | 3 | Sur l'accueil, je clique sur « Commander », puis je choisis le restaurant Tasty Crousty République | La carte s'affiche, le restaurant choisi est mémorisé | |
+| 7 | 3 | (Panier vide) J'ajoute 1 crousty classique avec une sauce | La page Panier montre 1 ligne : produit, sauce, quantité 1, prix 9,00 € | |
+| 8 | 3 | J'ajoute encore 1 crousty classique avec la même sauce | Il n'y a toujours qu'une ligne, la quantité passe à 2 | |
+| 9 | 3 | (Panier vide, restaurant République) J'ajoute 2 crousty classiques avec 2 sauces différentes, puis 1 soda | Le panier a 3 lignes, le total est 20,50 € | |
+| 10 | 3 | Je clique sur « Retirer » sur la ligne du soda | La ligne disparaît, il reste 2 lignes, le total passe à 18,00 € | |
+| 11 | 3 | Avec 10 articles dans le panier, j'essaie d'en ajouter un 11e | Le message « Une commande contient au maximum 10 articles. » s'affiche, le panier ne change pas | |
+
+> Astuce : le panier est gardé dans la session. Pour repartir d'un panier vide, ouvrez le site dans une fenêtre de navigation privée.
