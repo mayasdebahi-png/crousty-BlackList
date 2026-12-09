@@ -39,7 +39,7 @@
 
 **Prénom :Youssouf
 
-- Ce que j'ai réalisé dans le projet (numéros de TODO, liens des pull requests) :S2-03 et S2-02 
+- Ce que j'ai réalisé dans le projet (numéros de TODO, liens des pull requests) :[S2-03 et S2-02 ](https://github.com/mayasdebahi-png/crousty-BlackList/pull/30), https://github.com/mayasdebahi-png/crousty-BlackList/pull/31, https://github.com/mayasdebahi-png/crousty-BlackList/pull/32, https://github.com/mayasdebahi-png/crousty-BlackList/pull/33
 - Ce que je sais maintenant faire seul : branche pull request,fusioner..
 - Ce que je n'ai pas encore compris : pleine de choses 
 - Ce qui n'est pas terminé et où ça en est (nom de la branche) : normalemet rien
