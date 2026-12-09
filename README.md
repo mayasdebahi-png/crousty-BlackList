@@ -15,7 +15,7 @@ Projet réalisé en équipe, en méthode Scrum, dans le cadre du **BTS SIO optio
 |---|---|---|
 | Mayas Debahi | mayasdebahi-png | Sprint 1 et Sprint 3 |
 | Zhang Jiamo | zhangjiamo | Sprint 2 |
-| Youssouf Gueye | YoussoufGueye | Pas de Scrum Master pour l'instant |
+| Youssouf Gueye | YoussoufGueye | Sprint 4 |
 
 ---
 
