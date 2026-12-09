@@ -19,13 +19,14 @@ public class CommandeService
     }
 
     public static string GenererCodeRetrait()
-    {
-        // TODO S4-02 (sprint 4) : fabriquer le code de retrait (RG8).
-        //   Consigne : renvoyer un code de 4 chiffres tiré au hasard, sous forme de texte.
-        //   Indice   : Random.Shared.Next(min, max) donne un nombre au hasard (max exclu).
-        //              Attention : le code « 0042 » doit garder ses zéros devant.
-        return "0000";
-    }
+{
+    // TODO S4-02 (sprint 4) : fabriquer le code de retrait (RG8).
+    //   Consigne : renvoyer un code de 4 chiffres tiré au hasard, sous forme de texte.
+    //   Indice   : Random.Shared.Next(min, max) donne un nombre au hasard (max exclu).
+    //              Attention : le code « 0042 » doit garder ses zéros devant.
+    int code = Random.Shared.Next(0, 10000); // un nombre entre 0000 et 9999
+    return code.ToString("D4");              // « D4 » force 4 chiffres, avec zéros devant
+}
 
     /// <summary>
     /// Valide le panier : prix recalculés, total, enregistrement en base.
