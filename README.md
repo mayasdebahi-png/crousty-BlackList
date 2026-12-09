@@ -13,15 +13,35 @@ Projet réalisé en équipe, en méthode Scrum, dans le cadre du **BTS SIO optio
 
 | Prénom Nom | Pseudo GitHub | Scrum Master au sprint |
 |---|---|---|
-| Mayas Debahi | mayasdebahi-png | Sprint 1 |
+| Mayas Debahi | mayasdebahi-png | Sprint 1 et Sprint 3 |
 | Zhang Jiamo | zhangjiamo | Sprint 2 |
-| Youssouf Gueye | YoussoufGueye | Sprint 3 |
+| Youssouf Gueye | YoussoufGueye | Pas de Scrum Master pour l'instant |
 
 ---
 
 ## Ce que fait le site aujourd'hui
 
-Au départ, le site **démarre et fonctionne**, mais il fait peu de choses : la page d'accueil vérifie que la base de données répond, les autres pages existent mais sont vides. À chaque sprint, vous complétez les parties marquées `TODO` (voir [Où est mon travail ?](#où-est-mon-travail-)).
+État à la fin du **sprint 3** (version `v1.0`) : le visiteur choisit son restaurant, parcourt la carte, remplit son panier en choisissant la sauce de ses plats, retire une ligne et voit le total à payer. Une commande contient au maximum 10 articles. Les pages légales (mentions légales, confidentialité, conditions de vente) sont accessibles depuis le pied de page.
+
+À venir : la validation de la commande avec le créneau et le code de retrait (sprint 4), puis l'écran cuisine (sprint 5). À chaque sprint, vous complétez les parties marquées `TODO` (voir [Où est mon travail ?](#où-est-mon-travail-)).
+
+### Captures d'écran
+
+**1. Choisir son restaurant, puis parcourir la carte**
+
+| Choix du restaurant | La carte |
+|---|---|
+| ![Choix du restaurant](docs/captures/choix-restaurant.jpg) | ![La carte](docs/captures/carte.jpg) |
+
+**2. Le panier : 2 crousty classiques avec 2 sauces différentes et 1 soda (20,50 €), puis le soda retiré (18,00 €)**
+
+| Total 20,50 € | Total 18,00 € |
+|---|---|
+| ![Panier à 20,50 €](docs/captures/panier-20-50.jpg) | ![Panier à 18,00 €](docs/captures/panier-18-00.jpg) |
+
+**3. Le 11e article est refusé**
+
+![Message : une commande contient au maximum 10 articles](docs/captures/limite-10-articles.jpg)
 
 ---
 
